@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case: Reorganização Financeira - Luiz Henrique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <p>Luiz Henrique · PM</p>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cases.html" class="active">Cases</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <p class="case-eyebrow">Bradesco</p>
+    <h1>Reorganização Financeira</h1>
+    <p class="lede">Business Owner de uma carteira de ~R$7 bilhões em crédito PF. Diagnóstico de ponta a ponta de uma falha financeira não óbvia — e a correção que eliminou o risco.</p>
+
+    <div class="stats-grid">
+      <div class="stat">
+        <span class="stat-label">Carteira sob gestão</span>
+        <span class="stat-value">~R$7 bi</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Receita protegida / mês</span>
+        <span class="stat-value">R$400K–3M</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Reincidência após a correção</span>
+        <span class="stat-value stat-good">0 casos</span>
+      </div>
+    </div>
+
+    <section class="case-section">
+      <p class="case-eyebrow">Contexto</p>
+      <h2>Como funciona a Reorg</h2>
+      <p>A Reorganização consolida os contratos existentes de um cliente e o saldo do cheque especial em uso numa única operação refinanciada. No canal agência, o sistema processava os contratos um por um — creditando e debitando o valor cheio de cada um até zerar a conta — pra depois somar tudo num novo contrato, com nova carência e plano de parcelas.</p>
+    </section>
+
+    <section class="case-section">
+      <p class="case-eyebrow">Discovery — causa raiz</p>
+      <h2>Um bug restrito a um canal</h2>
+      <p>Usar cheque especial deixa a conta negativa e gera juros retroativos no ciclo seguinte — por isso, o gerente devia adicionar 10% ao valor do cheque como buffer. Só na agência, esse valor extra não era vinculado corretamente pelo sistema, estourando contas em até R$1 milhão. O padrão foi identificado via reclamações de gerentes no time de qualidade, o que motivou a abertura de um incidente formal com TI.</p>
+    </section>
+
+    <section class="case-section case-section-role">
+      <p class="case-eyebrow">Papel &amp; processo</p>
+      <h2>Da reclamação à correção</h2>
+      <p>Como gestor do produto, acompanhei o ciclo completo: da reclamação recebida via qualidade, à abertura do incidente com TI, ao aprofundamento técnico nos lançamentos contábeis pra isolar a causa raiz, até o desenho da regra de correção — coordenando com crédito, jurídico e tecnologia pra validar a correção sem introduzir novo risco.</p>
+    </section>
+
+    <section class="case-section">
+      <p class="case-eyebrow">Solução</p>
+      <h2>Uma regra de validação, não uma reescrita</h2>
+      <p>Regra que compara o valor do novo contrato contra a soma dos originais + cheque especial + 10% de buffer antes de liberar a operação — bloqueando e pedindo conferência manual quando os valores não batem. Decisão consciente diante do contexto real do banco: Times pequenos e sobrecarregados precisam de soluções pragmáticas, não reescrita do motor de cálculo.</p>
+    </section>
+
+    <section class="case-section">
+      <p class="case-eyebrow">Resultado</p>
+      <h2>Zero reincidência</h2>
+      <p>O problema, que ocorria 2 a 3 vezes por mês com prejuízo de R$200 mil a R$1 milhão por ocorrência, nunca mais se repetiu desde a implementação da regra.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Luiz Henrique - Product Manager.</p>
+  </footer>
+
+</body>
+</html>
